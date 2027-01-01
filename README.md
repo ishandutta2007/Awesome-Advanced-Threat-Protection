@@ -26,7 +26,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -38,11 +38,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Advanced Threat Protection (ATP) market is estimated at **$12B–$15B+** annually, driven by rising ransomware sophistication, zero-day exploits, and cloud-native workload adoption. The sector is **moderately fragmented**: a handful of hyperscale and platform-consolidation leaders (Microsoft, Cisco, Palo Alto Networks, CrowdStrike, Fortinet, Zscaler) capture the majority of enterprise spend, while specialized vendors and a thriving open-source ecosystem serve niche, self-hosted, and defense-in-depth deployments.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ The global Advanced Threat Protection (ATP) market is estimated at **$12B–$15B
 
 
 
-## Open-Source GitHub Projects
+## 🛡️ Open-Source GitHub Projects
 
 - **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
   Self-hosted open-source DNS sinkhole configurable with threat-intelligence blocklists to block malware C2 callbacks, phishing domains, and cryptomining at the DNS layer.
@@ -126,7 +126,7 @@ The global Advanced Threat Protection (ATP) market is estimated at **$12B–$15B
 
 
 
-### Additional Strong Open-Source Options
+### 🧩 Additional Strong Open-Source Options
 
 
 
@@ -146,7 +146,7 @@ The global Advanced Threat Protection (ATP) market is estimated at **$12B–$15B
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
