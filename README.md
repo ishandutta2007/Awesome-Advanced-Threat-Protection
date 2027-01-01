@@ -161,3 +161,8 @@ The global Advanced Threat Protection (ATP) market is estimated at **$12B–$15B
 2. Add/edit entries in `README.md` (follow existing format).
 
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Advanced-Threat-Protection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Advanced-Threat-Protection&type=date&legend=top-left)
