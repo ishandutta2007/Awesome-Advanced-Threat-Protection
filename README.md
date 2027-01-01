@@ -166,3 +166,9 @@ The global Advanced Threat Protection (ATP) market is estimated at **$12B–$15B
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Advanced-Threat-Protection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Advanced-Threat-Protection&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Advanced Threat Protection**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and the security community.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007) — [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
