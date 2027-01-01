@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Advanced Threat Protection Banner" width="100%" />
+</p>
+
 # Awesome Advanced Threat Protection (ATP)
 
 ## Best SaaS & Open-Source Advanced Threat Prevention Tools (2027)
