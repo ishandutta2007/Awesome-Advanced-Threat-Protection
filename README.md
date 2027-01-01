@@ -67,67 +67,67 @@ The global Advanced Threat Protection (ATP) market is estimated at **$12B–$15B
 
 ## 🛡️ Open-Source GitHub Projects
 
-- **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
+- **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub_Stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
   Self-hosted open-source DNS sinkhole configurable with threat-intelligence blocklists to block malware C2 callbacks, phishing domains, and cryptomining at the DNS layer.
 
-- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
+- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub_Stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
   Network-wide open-source DNS filtering server supporting encrypted DNS (DoH/DoT) and automated threat-intelligence blocklists to stop malicious domains in real time.
 
-- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered open-source endpoint visibility and threat-hunting instrumentation framework for querying process, socket, kernel, and file state across Linux, macOS, and Windows.
 
-- **[Fail2ban](https://github.com/fail2ban/fail2ban)** [![GitHub stars](https://img.shields.io/github/stars/fail2ban/fail2ban?style=social&color=white)](https://github.com/fail2ban/fail2ban/stargazers)  
+- **[Fail2ban](https://github.com/fail2ban/fail2ban)** [![GitHub_Stars](https://img.shields.io/github/stars/fail2ban/fail2ban?style=social&color=white)](https://github.com/fail2ban/fail2ban/stargazers)  
   Lightweight open-source intrusion prevention framework that monitors authentication and service logs to dynamically update firewall rules and ban brute-force attackers.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Comprehensive open-source XDR and SIEM platform featuring File Integrity Monitoring (FIM), vulnerability detection, and automated active response scripts to block threats in real time.
 
-- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Modern open-source, collaborative intrusion prevention engine analyzing behavioral logs and enforcing real-time bouncers across firewalls, reverse proxies, and cloud WAFs.
 
-- **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** [![GitHub stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
+- **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** [![GitHub_Stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
   Next-generation open-source Web Application Firewall and reverse proxy integrating ModSecurity CRS, CrowdSec, bad-bot blocking, and automated TLS out of the box.
 
-- **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** [![GitHub stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
+- **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=social&color=white)](https://github.com/OpenCTI-Platform/opencti/stargazers)  
   Modern open-source Cyber Threat Intelligence platform structuring adversary TTPs, malware families, and observables in STIX 2 format to drive automated prevention rules.
 
-- **[YARA](https://github.com/VirusTotal/yara)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
+- **[YARA](https://github.com/VirusTotal/yara)** [![GitHub_Stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
   Industry-standard open-source pattern-matching engine enabling inline scanners, email gateways, and sandboxes to identify and block malware families via binary rules.
 
-- **[ModSecurity](https://github.com/owasp-modsecurity/ModSecurity)** [![GitHub stars](https://img.shields.io/github/stars/owasp-modsecurity/ModSecurity?style=social&color=white)](https://github.com/owasp-modsecurity/ModSecurity/stargazers)  
+- **[ModSecurity](https://github.com/owasp-modsecurity/ModSecurity)** [![GitHub_Stars](https://img.shields.io/github/stars/owasp-modsecurity/ModSecurity?style=social&color=white)](https://github.com/owasp-modsecurity/ModSecurity/stargazers)  
   Foundational open-source cross-platform Web Application Firewall engine providing real-time HTTP traffic monitoring, logging, and inline attack blocking.
 
-- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF-graduated open-source runtime security engine using eBPF to detect anomalous container and Linux host behavior, pairing with Falcosidekick for automated pod/process termination.
 
-- **[Zeek](https://github.com/zeek/zeek)** [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
+- **[Zeek](https://github.com/zeek/zeek)** [![GitHub_Stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
   Powerful open-source network security monitor generating rich, structured protocol logs and behavioral telemetry for deep threat hunting and automated IPS integration.
 
-- **[ClamAV](https://github.com/Cisco-Talos/clamav)** [![GitHub stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
+- **[ClamAV](https://github.com/Cisco-Talos/clamav)** [![GitHub_Stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
   Open-source antivirus and anti-malware engine maintained by Cisco Talos for scanning files, mail gateways, and web uploads against known trojans and malicious payloads.
 
-- **[Suricata](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+- **[Suricata](https://github.com/OISF/suricata)** [![GitHub_Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
   High-performance, multi-threaded open-source Intrusion Prevention System (IPS) and Intrusion Detection System (IDS) capable of inline packet dropping, TLS inspection, and Lua scripting.
 
-- **[MISP (Malware Information Sharing Platform)](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+- **[MISP (Malware Information Sharing Platform)](https://github.com/MISP/MISP)** [![GitHub_Stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
   Open-source threat intelligence platform for aggregating, correlating, and automatically pushing high-confidence Indicators of Compromise (IoCs) to firewalls, IPS, and EDRs.
 
-- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
   Open-source eBPF-based security observability and runtime enforcement tool capable of synchronously blocking malicious syscalls, privilege escalations, and unauthorized sockets in the kernel.
 
-- **[OPNsense (with Suricata & Zenarmor)](https://github.com/opnsense/core)** [![GitHub stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
+- **[OPNsense (with Suricata & Zenarmor)](https://github.com/opnsense/core)** [![GitHub_Stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
   Open-source enterprise firewall and routing platform supporting inline IPS, GeoIP blocking, DNS sinkholing, and automated threat-feed blacklists at the network perimeter.
 
-- **[Coraza WAF](https://github.com/corazawaf/coraza)** [![GitHub stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
+- **[Coraza WAF](https://github.com/corazawaf/coraza)** [![GitHub_Stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
   Enterprise-grade, OWASP ModSecurity-compatible open-source Web Application Firewall written in Go providing inline prevention against SQLi, XSS, RCE, and zero-day web exploits.
 
-- **[CAPE Sandbox (Malware Configuration And Payload Extraction)](https://github.com/kevoreilly/CAPEv2)** [![GitHub stars](https://img.shields.io/github/stars/kevoreilly/CAPEv2?style=social&color=white)](https://github.com/kevoreilly/CAPEv2/stargazers)  
+- **[CAPE Sandbox (Malware Configuration And Payload Extraction)](https://github.com/kevoreilly/CAPEv2)** [![GitHub_Stars](https://img.shields.io/github/stars/kevoreilly/CAPEv2?style=social&color=white)](https://github.com/kevoreilly/CAPEv2/stargazers)  
   Leading open-source automated malware analysis and sandboxing system (evolved from Cuckoo) for detonating suspicious files/URLs and extracting payloads and C2 configurations.
 
-- **[Snort 3](https://github.com/snort3/snort3)** [![GitHub stars](https://img.shields.io/github/stars/snort3/snort3?style=social&color=white)](https://github.com/snort3/snort3/stargazers)  
+- **[Snort 3](https://github.com/snort3/snort3)** [![GitHub_Stars](https://img.shields.io/github/stars/snort3/snort3?style=social&color=white)](https://github.com/snort3/snort3/stargazers)  
   Next-generation open-source network intrusion prevention and detection engine featuring multi-threaded packet processing, deep protocol inspection, and inline blocking rules.
 
-- **[Santa (North Pole Security / Google)](https://github.com/northpolesec/santa)** [![GitHub stars](https://img.shields.io/github/stars/northpolesec/santa?style=social&color=white)](https://github.com/northpolesec/santa/stargazers)  
+- **[Santa (North Pole Security / Google)](https://github.com/northpolesec/santa)** [![GitHub_Stars](https://img.shields.io/github/stars/northpolesec/santa?style=social&color=white)](https://github.com/northpolesec/santa/stargazers)  
   Open-source binary authorization system for macOS preventing unauthorized executable execution via cryptographic SHA-256 hash, signing certificate, and TeamID allow/block rules.
 
 
